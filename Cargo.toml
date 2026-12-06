@@ -1,0 +1,23 @@
+[package]
+name = "copy-backup-manager"
+version = "0.1.0"
+edition = "2021"
+description = "Copy/Backup Manager - a Windows GUI for Robocopy/Xcopy style copying and backups"
+authors = ["V-tech Software LLC"]
+
+[dependencies]
+# "persistence" remembers window size/position, panel widths and scroll positions between runs.
+eframe = { version = "0.29", features = ["persistence"] }
+rfd = "0.15"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = "0.4"
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
