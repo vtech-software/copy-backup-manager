@@ -2170,7 +2170,7 @@ impl App {
                                 RichText::new(format!("Copy/Backup Manager version {}", env!("CARGO_PKG_VERSION")))
                                     .strong(),
                             );
-                            ui.label(RichText::new("© 2026 V-tech Software LLC. All rights reserved.").color(muted()));
+                            ui.label(RichText::new("© 2026 V-tech Software LLC. Licensed under the MIT License.").color(muted()));
                             ui.label(
                                 RichText::new("Copying, redistributing or modifying this program without permission is prohibited.")
                                     .color(muted()),
